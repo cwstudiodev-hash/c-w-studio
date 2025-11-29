@@ -31,10 +31,7 @@ export default function Index() {
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-foreground mb-4">Nos Produits</h2>
-            <p className="text-lg text-muted-foreground">
-              Collection exclusive C&W Studios
-            </p>
+            <img src="https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2Fdd8d9de66c9147bcb917e8826bce8e0f?format=webp&width=400" alt="C&W Studios" className="w-24 h-24 mx-auto mb-4" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
