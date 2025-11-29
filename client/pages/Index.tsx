@@ -8,8 +8,10 @@ const PRODUCTS = [
     id: "1",
     name: "Hoodie Blanc C&W Studios",
     price: 249,
-    description: "Hoodie premium blanc avec logo C&W Studios. Confort et style réunis.",
-    image: "https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2Fbeb697050f1e41df8b3a98607324c173?format=webp&width=800",
+    description:
+      "Hoodie premium blanc avec logo C&W Studios. Confort et style réunis.",
+    image:
+      "https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2Fbeb697050f1e41df8b3a98607324c173?format=webp&width=800",
     rating: 5.0,
     reviews: 12,
   },
@@ -17,8 +19,10 @@ const PRODUCTS = [
     id: "2",
     name: "Hoodie Noir C&W Studios",
     price: 249,
-    description: "Hoodie noir premium avec design exclusif. Qualité supérieure et détails raffinés.",
-    image: "https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2F024899ed072d4451ba928e0000cd2b6d?format=webp&width=800",
+    description:
+      "Hoodie noir premium avec design exclusif. Qualité supérieure et détails raffinés.",
+    image:
+      "https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2F024899ed072d4451ba928e0000cd2b6d?format=webp&width=800",
     rating: 5.0,
     reviews: 15,
   },
@@ -31,10 +35,11 @@ export default function Index() {
       <section className="py-16 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-foreground mb-4">Nos Produits</h2>
-            <p className="text-lg text-muted-foreground">
-              Collection exclusive C&W Studios
-            </p>
+            <img
+              src="https://cdn.builder.io/api/v1/image/assets%2F11bcdda99c8940bd852374c24fd521cb%2Fdd8d9de66c9147bcb917e8826bce8e0f?format=webp&width=400"
+              alt="C&W Studios"
+              className="w-24 h-24 mx-auto mb-4"
+            />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
